@@ -5,7 +5,7 @@ with open('pblconvert/version.py') as f:
     exec(f.read())
 
 requires = [
-    'lxml==3.4.4',
+    'lxml==6.1.0',
     'cairosvg',
     'mock',
     'Pillow',
