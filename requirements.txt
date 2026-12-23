@@ -1,5 +1,5 @@
 #--extra-index-url https://pebble:W9Ngyc3ohHFvLKfUUxmVruCmBaHQxNBCpfDCXyoAwLJgncZmAw@pypi.pbl.io/
-Pillow==2.0.0
+Pillow==13.0.0
 freetype-py==1.0
 ply==3.4
 pyusb==1.0.0b2
