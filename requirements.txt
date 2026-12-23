@@ -4,7 +4,7 @@ freetype-py==1.0
 ply==3.4
 pyusb==1.0.0b2
 pyserial==2.7
-sh==1.04
+sh==2.2.4
 pypng==0.0.16
 pexpect
 cobs<1.2.0
