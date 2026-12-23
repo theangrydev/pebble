@@ -10,7 +10,7 @@ pexpect
 cobs<1.2.0
 svg.path<5
 requests
-GitPython==1.0.1
+GitPython==3.2.1
 pyelftools==0.23
 pycrypto==2.6.1
 mock
